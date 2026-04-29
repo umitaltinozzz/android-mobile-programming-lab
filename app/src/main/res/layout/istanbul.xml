@@ -1,0 +1,97 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- İlk Satır -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- İlk Sütun -->
+        <ImageView
+            android:src="@drawable/istanbul"
+            android:layout_width="120dp"
+            android:layout_height="140dp"
+            android:layout_weight="1"
+            android:text="Sütun 1"/>
+
+        <!-- İkinci Sütun -->
+
+
+        <!-- Üçüncü Sütun -->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="11dp"
+            android:layout_weight="1"
+            android:text="Ankaray, Türkiye'nin başkenti Ankara'da bulunan bir hafif raylı toplu taşıma sistemi olan Ankaray AŞ tarafından işletilen bir metro hattıdır. Ankara'nın ulaşım ihtiyaçlarını karşılamak amacıyla inşa edilen Ankaray, modern ve etkili bir ulaşım alternatifi olarak şehirdeki yerli ve yabancı milyonlarca insan tarafından tercih edilmektedir.
+
+"/>
+    </LinearLayout>
+
+    <!-- İkinci Satır -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- İlk Sütun -->
+        <ImageView
+            android:src="@drawable/istanbul2"
+            android:layout_width="120dp"
+            android:layout_height="140dp"
+            android:layout_weight="1"
+            android:text="Sütun 1"/>
+
+        <!-- İkinci Sütun -->
+
+
+        <!-- Üçüncü Sütun -->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="11dp"
+            android:layout_weight="1"
+            android:text="Ankaray hattı, Kızılay ile Dikimevi arasında uzanmaktadır ve toplamda 8 istasyondan oluşmaktadır. Kızılay, Necatibey, Bahçelievler, Maltepe, Tandoğan, Beşevler, Kurtuluş ve Dikimevi istasyonları, hat boyunca hizmet veren istasyonlardır. Bu istasyonlar, Ankara'nın en işlek bölgelerine ve önemli noktalarına kolay erişim sağlamaktadır.
+
+"/>
+
+    </LinearLayout>
+
+    <!-- İkinci Satır -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- İlk Sütun -->
+        <ImageView
+            android:src="@drawable/istanbul3"
+            android:layout_width="120dp"
+            android:layout_height="140dp"
+            android:layout_weight="1"
+            android:text="Sütun 1"/>
+
+        <!-- İkinci Sütun -->
+
+
+        <!-- Üçüncü Sütun -->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="11dp"
+            android:layout_weight="1"
+            android:text="Ankaray hattı, Kızılay ile Dikimevi arasında uzanmaktadır ve toplamda 8 istasyondan oluşmaktadır. Kızılay, Necatibey, Bahçelievler, Maltepe, Tandoğan, Beşevler, Kurtuluş ve Dikimevi istasyonları, hat boyunca hizmet veren istasyonlardır. Bu istasyonlar, Ankara'nın en işlek bölgelerine ve önemli noktalarına kolay erişim sağlamaktadır.
+
+"/>
+
+        <!-- Üçüncü Sütun -->
+
+    </LinearLayout>
+
+</LinearLayout>
+
+
